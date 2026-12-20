@@ -71,7 +71,7 @@ export const PORTFOLIO_PROFILE = {
   linkedinHandle: 'in/vinoth-babu-s-401487340',
   contactEmail: 'vinothbabu679@gmail.com',
   formEndpoint: '',
-  resumeUrl: '/Vinoth_Babu_Resume.pdf',
+  resumeUrl: '/Vinoth_Resume2.pdf',
   resumeFilename: 'Vinoth_Babu_Resume.pdf',
   heroRoles: [
     'Aspiring AI Engineer',

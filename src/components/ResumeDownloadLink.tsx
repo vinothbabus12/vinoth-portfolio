@@ -10,8 +10,8 @@ interface ResumeDownloadLinkProps {
 }
 
 /**
- * Shared accessible resume download link pointing to /Vinoth_Babu_Resume.pdf
- * with an explicit download filename for desktop and mobile browsers.
+ * Shared accessible resume download link pointing to /Vinoth_Resume2.pdf
+ * with an explicit download filename (Vinoth_Babu_Resume.pdf) for desktop and mobile browsers.
  */
 export function ResumeDownloadLink({
   children,
