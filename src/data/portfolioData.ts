@@ -193,25 +193,11 @@ export const PROJECTS: ProjectItem[] = [
 
 export const CERTIFICATIONS: CertificationItem[] = [
   {
-    id: 'ml-course',
-    title: 'Machine Learning Course',
-    issuer: 'Recently Completed',
+    id: 'ml-beginners-simplilearn',
+    title: 'Machine Learning for Beginners',
+    issuer: 'Simplilearn SkillUp',
     status: 'Completed',
-    focusArea: 'Supervised & unsupervised learning fundamentals, model evaluation, and applied ML workflows.',
-  },
-  {
-    id: 'aws-dev',
-    title: 'AWS Essential Training for Developers',
-    issuer: 'Coursera',
-    status: 'Course Completed',
-    focusArea: 'Core AWS developer services, cloud architecture basics, and application deployment fundamentals.',
-  },
-  {
-    id: 'aws-clf-c02',
-    title: 'AWS Certified Cloud Practitioner CLF-C02 Learning Course',
-    issuer: 'Coursera',
-    status: 'Course Completed',
-    focusArea: 'Cloud concepts, security & compliance, pricing models, and core AWS infrastructure services.',
+    focusArea: 'Gained foundational knowledge of Machine Learning concepts and their applications in solving real-world problems.',
   },
 ];
 

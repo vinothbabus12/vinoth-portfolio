@@ -11,15 +11,19 @@ export function CertificationsSection() {
         <Reveal>
           <SectionHeader
             eyebrow="04 · Certifications"
-            title="Courses & Cloud Foundations"
-            subtitle="Structured learning across machine learning fundamentals and AWS cloud architecture."
+            title="Certificate"
+            subtitle="Foundational learning in machine learning concepts and real-world applications."
           />
         </Reveal>
 
-        <div className="grid gap-6 md:grid-cols-3">
+        <div
+          className={`mx-auto ${
+            CERTIFICATIONS.length === 1 ? 'max-w-xl' : 'grid gap-6 md:grid-cols-2 lg:grid-cols-3'
+          }`}
+        >
           {CERTIFICATIONS.map((cert, idx) => (
             <Reveal key={cert.id} delayMs={idx * 85} className="flex">
-              <SpotlightCard className="p-6 sm:p-7 w-full" contentClassName="justify-between">
+              <SpotlightCard className="p-6 sm:p-8 w-full" contentClassName="justify-between">
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-5">
                     <span className="inline-flex h-12 w-12 items-center justify-center rounded-2xl border border-violet-400/30 bg-gradient-to-br from-violet-600/25 to-purple-700/15 text-violet-300">
@@ -36,11 +40,11 @@ export function CertificationsSection() {
                     {cert.issuer}
                   </p>
 
-                  <h3 className="font-display text-lg sm:text-xl font-semibold leading-snug text-white">
+                  <h3 className="font-display text-xl sm:text-2xl font-semibold leading-snug text-white">
                     {cert.title}
                   </h3>
 
-                  <p className="mt-3 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-3 text-sm sm:text-base leading-relaxed text-slate-400">
                     {cert.focusArea}
                   </p>
                 </div>
@@ -57,13 +61,7 @@ export function CertificationsSection() {
                       <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                     </a>
                   </div>
-                ) : (
-                  <div className="mt-6 pt-4 border-t border-white/10">
-                    <span className="font-mono text-[11px] text-slate-500">
-                      Verification link not attached
-                    </span>
-                  </div>
-                )}
+                ) : null}
               </SpotlightCard>
             </Reveal>
           ))}
