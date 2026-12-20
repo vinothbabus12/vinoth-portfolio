@@ -1,6 +1,4 @@
 import speakmatePreview from '../assets/projects/speakmate-ai.jpg';
-import fileHousePreview from '../assets/projects/file-house.jpg';
-import teaTimePreview from '../assets/projects/tea-time.jpg';
 
 export interface NavItem {
   label: string;
@@ -182,38 +180,14 @@ export const PROJECTS: ProjectItem[] = [
   {
     id: 'speakmate-ai',
     title: 'SpeakMate AI',
-    category: 'Conversational AI Platform',
+    category: 'Conversational AI Assistant',
     description:
-      'An AI-powered English communication practice platform that allows users to have real-time voice conversations with an AI assistant to improve their spoken English and communication confidence.',
-    technologies: ['Python', 'FastAPI', 'React', 'Firebase', 'OpenAI API'],
+      'An AI-powered English speaking practice assistant that helps users improve their spoken English through interactive AI conversations.',
+    technologies: ['Python', 'FastAPI', 'React', 'Firebase', 'Gemini AI'],
     image: speakmatePreview,
     imageAlt: 'SpeakMate AI dark-mode voice conversation assistant interface preview',
     githubUrl: '',
-    liveUrl: '',
-  },
-  {
-    id: 'file-house',
-    title: 'File House',
-    category: 'Cloud Storage & Auth App',
-    description:
-      'A secure cloud-based file storage web application that allows users to authenticate and manage their personal files through a simple interface.',
-    technologies: ['Python', 'Flask', 'Firebase Authentication', 'HTML', 'CSS', 'JavaScript'],
-    image: fileHousePreview,
-    imageAlt: 'File House dark-mode cloud file management dashboard preview',
-    githubUrl: '',
-    liveUrl: '',
-  },
-  {
-    id: 'tea-time',
-    title: 'Tea Time',
-    category: 'Modern Web Experience',
-    description:
-      'A modern tea shop website featuring an attractive green-themed interface, tea collections and an interactive ordering experience.',
-    technologies: ['HTML', 'CSS', 'JavaScript'],
-    image: teaTimePreview,
-    imageAlt: 'Tea Time green-themed artisan tea shop web interface preview',
-    githubUrl: '',
-    liveUrl: '',
+    liveUrl: 'https://speak-mate-d4f2d.web.app',
   },
 ];
 
