@@ -9,6 +9,7 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  Phone,
   Send,
 } from 'lucide-react';
 import { PORTFOLIO_PROFILE } from '../data/portfolioData';
@@ -180,6 +181,25 @@ export function ContactSection() {
                       </span>
                     </div>
                   </div>
+
+                  {/* Phone */}
+                  <a
+                    href={`tel:${PORTFOLIO_PROFILE.phone}`}
+                    data-testid="contact-phone"
+                    className="group flex items-center gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-violet-400/45 hover:bg-violet-500/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+                  >
+                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/15 text-violet-300">
+                      <Phone className="h-5 w-5" aria-hidden="true" />
+                    </span>
+                    <div>
+                      <span className="block font-mono text-xs uppercase tracking-wider text-slate-400">
+                        Phone
+                      </span>
+                      <span className="mt-0.5 block text-sm font-medium text-white group-hover:text-violet-200">
+                        {PORTFOLIO_PROFILE.phone}
+                      </span>
+                    </div>
+                  </a>
 
                   {/* GitHub */}
                   <a
