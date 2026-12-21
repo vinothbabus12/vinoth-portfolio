@@ -104,7 +104,7 @@ export function LearningSection() {
                   End-to-End AI Engineering Goal
                 </h3>
                 <p className="mt-2 text-xs sm:text-sm leading-relaxed text-slate-300">
-                  Synthesizing Java &amp; Python backend engineering with PyTorch, Transformers, RAG, and Vector Databases to build reliable AI products.
+                  Combining Python, FastAPI, and modern AI frameworks including PyTorch, Transformers, RAG, and Vector Databases to build reliable AI-powered applications.
                 </p>
               </div>
               <div className="mt-5 pt-3 border-t border-white/10 font-mono text-[11px] text-violet-300">

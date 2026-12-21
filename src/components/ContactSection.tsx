@@ -148,7 +148,7 @@ export function ContactSection() {
           <SectionHeader
             eyebrow="07 · Contact"
             title="Let's Connect"
-            subtitle="Open to internships, entry-level software & AI engineering opportunities, and technical collaborations."
+            subtitle="Open to AI & Machine Learning internships, collaborative projects, and learning opportunities."
           />
         </Reveal>
 

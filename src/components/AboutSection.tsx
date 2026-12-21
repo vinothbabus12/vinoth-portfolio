@@ -1,4 +1,4 @@
-import { BookOpen, Code2, Compass, GraduationCap, MapPin, Sparkles } from 'lucide-react';
+import { BookOpen, Brain, Compass, GraduationCap, MapPin, Sparkles } from 'lucide-react';
 import { ABOUT_PILLARS, PORTFOLIO_PROFILE } from '../data/portfolioData';
 import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
@@ -18,8 +18,8 @@ export function AboutSection() {
         <Reveal>
           <SectionHeader
             eyebrow="01 · About Me"
-            title="Engineering Foundations Meets AI Curiosity"
-            subtitle="Grounded in software engineering fundamentals with a focused drive toward intelligent applications."
+            title="Driven by Curiosity for Applied AI"
+            subtitle="Combining Information Technology foundations with a focused commitment to intelligent, user-friendly applications."
           />
         </Reveal>
 
@@ -29,8 +29,8 @@ export function AboutSection() {
             <SpotlightCard className="p-6 sm:p-8 w-full" contentClassName="justify-between">
               <div>
                 <div className="inline-flex items-center gap-2 rounded-lg border border-violet-400/25 bg-violet-500/10 px-3 py-1.5 text-xs font-mono text-violet-300 mb-5">
-                  <Code2 className="h-4 w-4" aria-hidden="true" />
-                  <span>Developer Profile</span>
+                  <Brain className="h-4 w-4" aria-hidden="true" />
+                  <span>AI Engineer Profile</span>
                 </div>
 
                 <h3 className="font-display text-2xl font-bold text-white mb-4">
@@ -44,9 +44,9 @@ export function AboutSection() {
 
               <div className="mt-8 pt-6 border-t border-white/10 grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
                 <div className="rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5">
-                  <span className="block font-mono text-slate-400">Primary Language</span>
+                  <span className="block font-mono text-slate-400">Primary Focus</span>
                   <span className="mt-0.5 block text-sm font-semibold text-violet-200">
-                    {PORTFOLIO_PROFILE.primaryLanguage}
+                    {PORTFOLIO_PROFILE.focusSummary}
                   </span>
                 </div>
                 <div className="rounded-xl border border-white/10 bg-white/[0.03] px-3.5 py-2.5">

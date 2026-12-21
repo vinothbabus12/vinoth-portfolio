@@ -66,7 +66,7 @@ export function Navbar({ activeSection }: NavbarProps) {
               {PORTFOLIO_PROFILE.name}
             </span>
             <span className="font-mono text-[11px] text-violet-300/80 hidden sm:block lg:hidden xl:block">
-              AI &amp; Software Dev
+              Aspiring AI Engineer
             </span>
           </span>
         </a>

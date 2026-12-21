@@ -1,4 +1,5 @@
 import speakmatePreview from '../assets/projects/speakmate-ai.jpg';
+import mlCertificatePreview from '../assets/ml-certificate-preview.png';
 
 export interface NavItem {
   label: string;
@@ -35,6 +36,10 @@ export interface CertificationItem {
   issuer: string;
   status: string;
   focusArea: string;
+  issuedDate?: string;
+  certificateCode?: string;
+  previewImage?: string;
+  fileUrl?: string;
   credentialUrl?: string;
 }
 
@@ -58,12 +63,13 @@ export interface RoadmapStep {
 
 export const PORTFOLIO_PROFILE = {
   name: 'Vinoth Babu',
+  roleTitle: 'Aspiring AI Engineer',
   initials: 'VB',
   educationShort: 'B.Tech Information Technology',
   college: 'Rathinam Technical Campus',
   status: 'Third-year student',
-  careerGoal: 'Aspiring AI Engineer and Software Developer',
-  primaryLanguage: 'Java',
+  careerGoal: 'Aspiring AI Engineer',
+  focusSummary: 'AI & Machine Learning Applications',
   location: 'Tamil Nadu, India',
   githubUrl: 'https://github.com/vinothbabus12',
   githubHandle: 'vinothbabus12',
@@ -75,13 +81,13 @@ export const PORTFOLIO_PROFILE = {
   resumeFilename: 'Vinoth_Babu_Resume.pdf',
   heroRoles: [
     'Aspiring AI Engineer',
-    'Java Developer',
-    'Software Developer',
+    'Machine Learning Enthusiast',
+    'AI Application Builder',
   ],
   heroTagline:
-    'Building intelligent solutions and creating meaningful digital experiences.',
+    'I am an Information Technology student passionate about Artificial Intelligence, Machine Learning, Deep Learning, and building practical AI-powered applications. I enjoy solving problems and developing user-friendly solutions using modern technologies.',
   aboutIntro:
-    "I'm Vinoth Babu, a passionate Information Technology student at Rathinam Technical Campus. I enjoy programming, solving problems, and developing real-world applications. I'm particularly interested in Artificial Intelligence, Machine Learning, and Software Development. I continuously work on improving my technical skills through projects and hands-on learning.",
+    'I am an Information Technology student passionate about Artificial Intelligence, Machine Learning, Deep Learning, and building practical AI-powered applications. I enjoy solving problems and developing user-friendly solutions using modern technologies.',
 };
 
 export const NAV_ITEMS: NavItem[] = [
@@ -104,14 +110,14 @@ export const ABOUT_PILLARS = [
   {
     id: 'interests',
     label: 'Core Interests',
-    title: 'AI, Machine Learning & Software Engineering',
-    detail: 'Exploring intelligent applications, conversational AI workflows, and clean full-stack architectures.',
+    title: 'Artificial Intelligence & Machine Learning',
+    detail: 'Exploring machine learning, natural language processing, and practical AI-powered user experiences.',
   },
   {
     id: 'career-goal',
     label: 'Career Goal',
-    title: 'AI Engineer & Software Developer',
-    detail: 'Combining Java-grounded software engineering discipline with Python-driven AI & LLM system design.',
+    title: 'Aspiring AI Engineer',
+    detail: 'Focused on designing and delivering reliable, user-friendly AI-powered applications with modern frameworks.',
   },
   {
     id: 'mindset',
@@ -128,7 +134,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
     subtitle: 'Core languages for problem-solving and application logic',
     accent: 'from-violet-500/20 to-indigo-500/10',
     skills: [
-      { name: 'Java', highlight: 'Primary' },
+      { name: 'Java' },
       { name: 'Python' },
       { name: 'JavaScript' },
     ],
@@ -197,7 +203,11 @@ export const CERTIFICATIONS: CertificationItem[] = [
     title: 'Machine Learning for Beginners',
     issuer: 'Simplilearn SkillUp',
     status: 'Completed',
+    issuedDate: '19th December 2026',
+    certificateCode: '11184591',
     focusArea: 'Gained foundational knowledge of Machine Learning concepts and their applications in solving real-world problems.',
+    previewImage: mlCertificatePreview,
+    fileUrl: '/ML_Certificate.pdf',
   },
 ];
 
