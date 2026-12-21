@@ -13,6 +13,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import { PORTFOLIO_PROFILE } from '../data/portfolioData';
+import { LeetCodeIcon } from './LeetCodeIcon';
 import { NeuralBackground } from './NeuralBackground';
 import { ResumeDownloadLink } from './ResumeDownloadLink';
 
@@ -184,6 +185,17 @@ export function HeroSection() {
                 className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/15 bg-white/[0.04] text-slate-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
               >
                 <Linkedin className="h-5 w-5" aria-hidden="true" />
+              </a>
+
+              <a
+                href={PORTFOLIO_PROFILE.leetcodeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LeetCode profile (opens in a new tab)"
+                data-testid="hero-leetcode"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/15 bg-white/[0.04] text-slate-200 transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+              >
+                <LeetCodeIcon className="h-5 w-5" />
               </a>
             </div>
           </div>

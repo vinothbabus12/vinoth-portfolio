@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Download, Github, Linkedin, Menu, X } from 'lucide-react';
 import { NAV_ITEMS, PORTFOLIO_PROFILE } from '../data/portfolioData';
+import { LeetCodeIcon } from './LeetCodeIcon';
 import { ResumeDownloadLink } from './ResumeDownloadLink';
 
 interface NavbarProps {
@@ -116,6 +117,16 @@ export function Navbar({ activeSection }: NavbarProps) {
             >
               <Linkedin className="h-4 w-4" aria-hidden="true" />
             </a>
+            <a
+              href={PORTFOLIO_PROFILE.leetcodeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LeetCode profile (opens in a new tab)"
+              data-testid="navbar-leetcode-desktop"
+              className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-white/12 bg-white/[0.04] text-slate-300 transition-all duration-200 hover:-translate-y-0.5 hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+            >
+              <LeetCodeIcon className="h-4 w-4" />
+            </a>
           </div>
 
           <ResumeDownloadLink
@@ -171,7 +182,7 @@ export function Navbar({ activeSection }: NavbarProps) {
             })}
           </ul>
           <div className="mt-4 pt-4 border-t border-white/10 space-y-3">
-            <div className="grid grid-cols-2 gap-2.5">
+            <div className="grid grid-cols-3 gap-2">
               <a
                 href={PORTFOLIO_PROFILE.githubUrl}
                 target="_blank"
@@ -179,7 +190,7 @@ export function Navbar({ activeSection }: NavbarProps) {
                 onClick={handleNavClick}
                 aria-label="GitHub profile (opens in a new tab)"
                 data-testid="navbar-github-mobile"
-                className="flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-3 py-2.5 text-sm font-medium text-slate-200 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white"
+                className="flex items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.04] px-2.5 py-2.5 text-sm font-medium text-slate-200 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white"
               >
                 <Github className="h-4 w-4 text-violet-300" aria-hidden="true" />
                 <span>GitHub</span>
@@ -191,10 +202,22 @@ export function Navbar({ activeSection }: NavbarProps) {
                 onClick={handleNavClick}
                 aria-label="LinkedIn profile (opens in a new tab)"
                 data-testid="navbar-linkedin-mobile"
-                className="flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-3 py-2.5 text-sm font-medium text-slate-200 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white"
+                className="flex items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.04] px-2.5 py-2.5 text-sm font-medium text-slate-200 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white"
               >
                 <Linkedin className="h-4 w-4 text-violet-300" aria-hidden="true" />
                 <span>LinkedIn</span>
+              </a>
+              <a
+                href={PORTFOLIO_PROFILE.leetcodeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={handleNavClick}
+                aria-label="LeetCode profile (opens in a new tab)"
+                data-testid="navbar-leetcode-mobile"
+                className="flex items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.04] px-2.5 py-2.5 text-sm font-medium text-slate-200 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white"
+              >
+                <LeetCodeIcon className="h-4 w-4 text-violet-300" />
+                <span>LeetCode</span>
               </a>
             </div>
             <ResumeDownloadLink

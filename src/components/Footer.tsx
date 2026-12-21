@@ -1,5 +1,6 @@
 import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
 import { PORTFOLIO_PROFILE } from '../data/portfolioData';
+import { LeetCodeIcon } from './LeetCodeIcon';
 
 export function Footer() {
   const emailHref = PORTFOLIO_PROFILE.contactEmail
@@ -39,6 +40,17 @@ export function Footer() {
             className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/12 bg-white/[0.03] text-slate-300 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
           >
             <Linkedin className="h-4 w-4" aria-hidden="true" />
+          </a>
+
+          <a
+            href={PORTFOLIO_PROFILE.leetcodeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LeetCode profile (opens in a new tab)"
+            data-testid="footer-leetcode"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/12 bg-white/[0.03] text-slate-300 transition hover:border-violet-400/50 hover:bg-violet-500/15 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+          >
+            <LeetCodeIcon className="h-4 w-4" />
           </a>
 
           <a

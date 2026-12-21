@@ -75,6 +75,8 @@ export const PORTFOLIO_PROFILE = {
   githubHandle: 'vinothbabus12',
   linkedinUrl: 'https://www.linkedin.com/in/vinoth-babu-s-401487340',
   linkedinHandle: 'in/vinoth-babu-s-401487340',
+  leetcodeUrl: 'https://leetcode.com/u/vinothbabu7/',
+  leetcodeHandle: 'vinothbabu7',
   contactEmail: 'vinothbabu679@gmail.com',
   formEndpoint: '',
   resumeUrl: '/Vinoth_Resume2.pdf',

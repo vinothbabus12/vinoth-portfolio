@@ -12,6 +12,7 @@ import {
   Send,
 } from 'lucide-react';
 import { PORTFOLIO_PROFILE } from '../data/portfolioData';
+import { LeetCodeIcon } from './LeetCodeIcon';
 import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
 import { SpotlightCard } from './SpotlightCard';
@@ -224,6 +225,33 @@ export function ContactSection() {
                         </span>
                         <span className="mt-0.5 block text-sm font-medium text-white group-hover:text-violet-200">
                           linkedin.com/{PORTFOLIO_PROFILE.linkedinHandle}
+                        </span>
+                      </div>
+                    </div>
+                    <ExternalLink
+                      className="h-4 w-4 shrink-0 text-slate-400 transition group-hover:text-violet-300"
+                      aria-hidden="true"
+                    />
+                  </a>
+
+                  {/* LeetCode */}
+                  <a
+                    href={PORTFOLIO_PROFILE.leetcodeUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-testid="contact-leetcode"
+                    className="group flex items-center justify-between gap-4 rounded-xl border border-white/10 bg-white/[0.03] p-4 transition hover:border-violet-400/45 hover:bg-violet-500/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+                  >
+                    <div className="flex items-center gap-4">
+                      <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-violet-400/25 bg-violet-500/15 text-violet-300">
+                        <LeetCodeIcon className="h-5 w-5" />
+                      </span>
+                      <div>
+                        <span className="block font-mono text-xs uppercase tracking-wider text-slate-400">
+                          LeetCode Profile
+                        </span>
+                        <span className="mt-0.5 block text-sm font-medium text-white group-hover:text-violet-200">
+                          leetcode.com/u/{PORTFOLIO_PROFILE.leetcodeHandle}
                         </span>
                       </div>
                     </div>
